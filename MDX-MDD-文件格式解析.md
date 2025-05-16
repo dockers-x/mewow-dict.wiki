@@ -52,21 +52,21 @@ colour
 writemdict
 一个 Python 库用来将 mdx 转换为 txt 文本
 
-https://bitbucket.org/xwang/mdict-analysis
+> https://bitbucket.org/xwang/mdict-analysis
 一个 Python 库可以用来制作 mdx 词典
 
-https://github.com/zhansliu/writemdict
-https://github.com/ffreemt/readmdict 读取 MDX 文件
+> https://github.com/zhansliu/writemdict
+> https://github.com/ffreemt/readmdict 读取 MDX 文件
 Java 库
 
-https://github.com/KnIfER/mdict-java
+> https://github.com/KnIfER/mdict-java
 更多
 
-https://github.com/liuyug/mdict-utils
-https://github.com/Litles/AutoMdxBuilder
-https://github.com/VimWei/MdxScraper
+> https://github.com/liuyug/mdict-utils
+> https://github.com/Litles/AutoMdxBuilder
+> https://github.com/VimWei/MdxScraper
 Related Posts
-[英语搭配语字典整理](https://einverne.github.io/post/2018/12/collocation-dictionary.html) - 12/14/2018
-[使用 nltk 词形还原](https://einverne.github.io/post/2018/11/nltk-lemmatization.html) - 11/08/2018
-[MDX/MDD 文件格式解析](https://einverne.github.io/post/2018/08/mdx-mdd-file-format.html) - 08/27/2018
-[Linux 下非常好用的字典 GoldenDict](https://einverne.github.io/post/2018/08/goldendict.html) - 08/19/2018
+> [英语搭配语字典整理](https://einverne.github.io/post/2018/12/collocation-dictionary.html) - 12/14/2018
+> [使用 nltk 词形还原](https://einverne.github.io/post/2018/11/nltk-lemmatization.html) - 11/08/2018
+> [MDX/MDD 文件格式解析](https://einverne.github.io/post/2018/08/mdx-mdd-file-format.html) - 08/27/2018
+> [Linux 下非常好用的字典 GoldenDict](https://einverne.github.io/post/2018/08/goldendict.html) - 08/19/2018
