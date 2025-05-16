@@ -1,4 +1,5 @@
 > 原文 https://einverne.github.io/post/2018/08/mdx-mdd-file-format.html
+
 MDict 将字典定义（关键字，解释）放在 MDX(全称 Mobile Dictionary eXchange) 文件中，字典相关的其他资源样式文件，比如图片，发音，样式放在 MDD 文件中，虽然存放的内容是不一样的，但是两种文件的结构是一致的。
 
 mdx 文件包含了词典所有的文本，HTML，索引头部以及单词解释
